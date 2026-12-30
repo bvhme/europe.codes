@@ -1,6 +1,7 @@
 # Contributing
 
-Feel free to use AI to inform your contributions and help you find the relevant information. However, all commits must be made by humans.
+Feel free to use AI to inform your contributions and help you find the relevant information.
+However, no commits can be signed by agents or AI.
 
 ## Conventions
 
