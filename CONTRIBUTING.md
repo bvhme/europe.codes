@@ -1,0 +1,10 @@
+# Contributing
+
+Feel free to use AI to inform your contributions and help you find the relevant information. However, all commits must be made by humans.
+
+## Conventions
+
+* This project uses markdown with frontmatter for all content
+* If a file is content from another source like a PDF or website, the source will be mentioned in the frontmatter with the `document-source-url` for the URL and `document-source-title` for the title.
+* Translated and machine translated files have the language suffix, for example `wetgeving.en.md`
+* File names and folders are lowercase and dashes only. For example `the-netherlands/gemeente-amsterdam/policy.md`
