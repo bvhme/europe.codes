@@ -1,12 +1,12 @@
 # Europe Codes
 
-Overview of developing public administrations.
+Overview of software developing public administrations, their open source policies, and their forges.
 
 This project for now serves as a personal knowledge base, and thus focusses heavily on the Dutch perspective.
 
 ## Structure
 
-There is a folder for every member state of the EU. In that folder there are folders for all the public organisations and collaborations that we have information on. The index.md file in an entity folder has the general information of an organisation.
+The `organisations` folder contains a folder for every member state of the EU and one for the EU institutions. Within each of these folders there are folders for all the public organisations and collaborations that we have information on. The `index.md` file in an entity folder has the general information of an organisation.
 
 ## Licence
 
