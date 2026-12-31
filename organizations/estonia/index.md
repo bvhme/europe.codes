@@ -27,6 +27,7 @@ Not known.
 
 ## Organizations
 
+* [Centre of Registers and Information Systems (RIK)](centre-of-registers-and-information-systems/index.md)
 * [Information System Authority (RIA)](information-system-authority/index.md)
 * [Ministry of Economic Affairs and Communications](ministry-of-economic-affairs-and-communications/index.md)
 * [Ministry of Foreign Affairs](ministry-of-foreign-affairs/index.md)

@@ -30,6 +30,7 @@ Not known.
 * [City of Bratislava](city-of-bratislava/index.md)
 * [Institute for Healthcare Analytics (IZA)](institute-for-healthcare-analytics/index.md)
 * [Ministry of Investments, Regional Development and Informatization (MIRRI)](ministry-of-investments-regional-development-and-informatization/index.md)
+* [National Agency for Network and Electronic Services (NASES)](nases/index.md)
 
 ## Sources
 

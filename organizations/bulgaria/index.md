@@ -26,6 +26,7 @@ Not known.
 * [Institute of Computer Science, Artificial Intelligence and Technology (INSAIT)](insait/index.md)
 * [Ministry of e-Government](ministry-of-e-government/index.md)
 * [Ministry of Innovation and Digital Transformation](ministry-of-innovation-and-digital-transformation/index.md)
+* [National Statistical Institute](national-statistical-institute/index.md)
 * [Sofia Municipality](sofia-municipality/index.md)
 * [State eGovernment Agency](state-egovernment-agency/index.md)
 

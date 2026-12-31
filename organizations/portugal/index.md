@@ -32,7 +32,9 @@ Not known.
 * [Council of Ministers for Digital Transition and Modernisation (CM-TDM)](council-of-ministers-for-digital-transition-and-modernisation/index.md)
 * [Council for Digitalisation in Public Administration (CDAP)](council-for-digitalisation-in-public-administration/index.md)
 * [Faculty of Sciences of the University of Lisbon](faculty-of-sciences-of-the-university-of-lisbon/index.md)
+* [Imprensa Nacional-Casa da Moeda (INCM)](imprensa-nacional-casa-da-moeda/index.md)
 * [Municipality of Barcelos](municipality-of-barcelos/index.md)
+* [Shared Services of the Ministry of Health (SPMS)](servicos-partilhados-do-ministerio-da-saude/index.md)
 
 ## Sources
 

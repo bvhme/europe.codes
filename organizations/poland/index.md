@@ -27,9 +27,12 @@ The National Digitalisation Strategy mandates an Open Source Software Programmes
 ## Organizations
 
 * [Centre for Information Technology (COI)](centre-for-information-technology/index.md)
+* [CERT Polska](cert-polska/index.md)
 * [City of Gdańsk](city-of-gdansk/index.md)
+* [City of Warsaw](city-of-warsaw/index.md)
 * [Digital Commons EDIC](../international/digital-commons-edic/index.md)
 * [e-Health Centre](e-health-centre/index.md)
+* [GovTech Polska](govtech-polska/index.md)
 * [Ministry of Digital Affairs](ministry-of-digital-affairs/index.md)
 * [Ministry of Digital Affairs Open Source Team](ministry-of-digital-affairs-open-source-team/index.md)
 * [National Digital Archive](national-digital-archive/index.md)

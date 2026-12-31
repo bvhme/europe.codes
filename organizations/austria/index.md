@@ -22,10 +22,13 @@ Not known.
 
 ## Organizations
 
-* [Federal Chancellery — Chief Digital Officer Task Force](federal-chancellery-chief-digital-officer-task-force/index.md)
+* [Bundesrechenzentrum (BRZ)](bundesrechenzentrum/index.md)
+* [City of Linz](city-of-linz/index.md)
+* [City of Salzburg](city-of-salzburg/index.md)
+* [City of Vienna](city-of-vienna/index.md)
 * [Digital Austria](digital-austria/index.md)
 * [eGovernment Innovation Centre (EGIZ)](egovernment-innovation-centre/index.md)
-* [City of Vienna](city-of-vienna/index.md)
+* [Federal Chancellery — Chief Digital Officer Task Force](federal-chancellery-chief-digital-officer-task-force/index.md)
 * [Vienna Business Agency](vienna-business-agency/index.md)
 
 ## Sources

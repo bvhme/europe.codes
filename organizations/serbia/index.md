@@ -24,8 +24,9 @@ Not known.
 
 ## Organizations
 
-* [Office for IT and e-Government](office-for-it-and-e-government/index.md)
 * [Ministry of Public Administration and Local Self-Government](ministry-of-public-administration-and-local-self-government/index.md)
+* [Office for IT and e-Government](office-for-it-and-e-government/index.md)
+* [Republic Geodetic Authority](republic-geodetic-authority/index.md)
 
 ## Sources
 
