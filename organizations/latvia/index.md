@@ -31,6 +31,7 @@ Not known.
 * [National Artificial Intelligence Centre](national-artificial-intelligence-centre/index.md)
 * [National Language Technology Platform (NLTP)](national-language-technology-platform/index.md)
 * [State Construction Control Bureau](state-construction-control-bureau/index.md)
+* [State Digital Development Agency (VDAA)](state-digital-development-agency/index.md)
 
 ## Sources
 

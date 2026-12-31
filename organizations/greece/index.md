@@ -23,9 +23,11 @@ Not known.
 ## Organizations
 
 * [City of Heraklion](city-of-heraklion/index.md)
+* [City of Thessaloniki](city-of-thessaloniki/index.md)
 * [GR digiGOV-innoHUB](gr-digigov-innohub/index.md)
 * [GRNET S.A.](grnet/index.md)
 * [Ministry of Digital Governance](ministry-of-digital-governance/index.md)
+* [National Documentation Centre (EKT)](national-documentation-centre/index.md)
 * [Open Technologies Alliance (GFOSS/EELLAK)](open-technologies-alliance/index.md)
 
 ## Sources

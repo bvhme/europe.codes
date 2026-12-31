@@ -29,11 +29,16 @@ The Digital Team acted as Italy’s de facto Open Source Programme Office in 201
 ## Organizations
 
 * [Agency for Digital Italy (AgID)](agency-for-digital-italy/index.md)
+* [Cineca](cineca/index.md)
 * [Competence Centre for Reuse and Open Source (CCROS)](competence-centre-for-reuse-and-open-source/index.md)
+* [Comune di Milano](comune-di-milano/index.md)
+* [CSI Piemonte](csi-piemonte/index.md)
 * [Department for Digital Transformation](department-for-digital-transformation/index.md)
 * [Digital Team (Team Digitale)](digital-team/index.md)
+* [Lepida ScpA](lepida/index.md)
 * [Ministry of Defence](ministry-of-defence/index.md)
 * [PagoPA S.p.A.](pagopa-spa/index.md)
+* [Regione del Veneto](regione-del-veneto/index.md)
 
 ## Sources
 

@@ -35,11 +35,17 @@ Not known.
 * [Decidim public-community collaboration](decidim-collaboration/index.md)
 * [Galician Free Software Office](galician-free-software-office/index.md)
 * [General Secretariat of Digital Administration](general-secretariat-of-digital-administration/index.md)
+* [Generalitat de Catalunya](generalitat-de-catalunya/index.md)
+* [Generalitat Valenciana](generalitat-valenciana/index.md)
 * [Government of Andalusia](government-of-andalusia/index.md)
 * [Government of Castilla-La Mancha](government-of-castilla-la-mancha/index.md)
+* [Government of Extremadura](government-of-extremadura/index.md)
+* [Government of La Rioja](government-of-la-rioja/index.md)
 * [HAZI Foundation](hazi-foundation/index.md)
 * [Madrid Municipality](madrid-municipality/index.md)
 * [National Agency for Digital Administration](national-agency-for-digital-administration/index.md)
+* [Region of Murcia](region-of-murcia/index.md)
+* [Zaragoza Municipality](zaragoza-municipality/index.md)
 
 ## Sources
 

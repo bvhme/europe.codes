@@ -28,7 +28,9 @@ Not known. OGCIO’s Head of Digital Services discussed a possible government OS
 * [Department of Public Expenditure, NDP Delivery and Reform (DPENDR)](department-of-public-expenditure-ndp-delivery-and-reform/index.md)
 * [Irish Health Service](irish-health-service/index.md)
 * [Lero Open Source and Open Science Programme Office](lero-open-source-and-open-science-programme-office/index.md)
+* [Local Government Management Agency (LGMA)](local-government-management-agency/index.md)
 * [LocalGov Drupal council partnership](../international/localgov-drupal/index.md)
+* [National Library of Ireland (NLI)](national-library-of-ireland/index.md)
 
 ## Sources
 
