@@ -21,8 +21,9 @@ The report places its projects in the [PagoPA GitHub organization](https://githu
 
 ## Has an OSPO, and what does it do
 
-Not known.
+PagoPA S.p.A. has run an internal Open Source Program Office since 2024 to govern the adoption and release of open source software across its digital ecosystem, according to the [EU OSPO Network members page](https://interoperable-europe.ec.europa.eu/collection/eu-ospo-network/network-members). It is a member of the [EU OSPO Network](../../international/eu-ospo-network/index.md).
 
 ## Sources
 
 * [OSOR country report](../osor-country-report.md)
+* [EU OSPO Network members — Interoperable Europe Portal](https://interoperable-europe.ec.europa.eu/collection/eu-ospo-network/network-members)

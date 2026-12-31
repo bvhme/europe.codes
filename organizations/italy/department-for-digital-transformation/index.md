@@ -21,8 +21,9 @@ The report says Immuni's code was available on GitHub and links [Designers Itali
 
 ## Has an OSPO, and what does it do
 
-Not known. The report does not establish that the successor department has an OSPO.
+The department leads national digital policy and platforms, including the Agency for Digital Transformation, the Developers Italia platform and community and other open source initiatives, according to the [EU OSPO Network members page](https://interoperable-europe.ec.europa.eu/collection/eu-ospo-network/network-members). It is listed as a member of the [EU OSPO Network](../../international/eu-ospo-network/index.md). The members page does not explicitly confirm a dedicated OSPO within the department.
 
 ## Sources
 
 * [OSOR country report](../osor-country-report.md)
+* [EU OSPO Network members — Interoperable Europe Portal](https://interoperable-europe.ec.europa.eu/collection/eu-ospo-network/network-members)

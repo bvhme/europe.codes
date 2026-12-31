@@ -30,6 +30,7 @@ Not known. A national Open Source Promotion Office is planned through CLAUSEN, b
 * [CLAUSEN](clausen/index.md)
 * [Computer Incident Response Center Luxembourg (CIRCL)](circl/index.md)
 * [Interdisciplinary Centre for Security, Reliability and Trust (SnT)](snt/index.md)
+* [Luxembourg House of Cybersecurity](luxembourg-house-of-cybersecurity/index.md)
 * [Luxembourg Institute of Science and Technology (LIST)](list/index.md)
 * [Luxembourg Media & Digital Design Centre](luxembourg-media-digital-design-centre/index.md)
 * [Ministry for Digitalisation](ministry-for-digitalisation/index.md)

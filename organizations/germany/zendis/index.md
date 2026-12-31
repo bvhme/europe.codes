@@ -19,8 +19,9 @@ Manages the [openCode](https://opencode.de/en/about-opencode) collaborative repo
 
 ## Has an OSPO, and what does it do
 
-Not known.
+ZenDiS (established 2022) is a federal competence and service centre that helps public administrations adopt open source, reduce vendor lock-in, and build digitally sovereign platforms, according to the [EU OSPO Network members page](https://interoperable-europe.ec.europa.eu/collection/eu-ospo-network/network-members). It is a member of the [EU OSPO Network](../../international/eu-ospo-network/index.md).
 
 ## Sources
 
 * [OSOR country report](../osor-country-report.md)
+* [EU OSPO Network members — Interoperable Europe Portal](https://interoperable-europe.ec.europa.eu/collection/eu-ospo-network/network-members)
