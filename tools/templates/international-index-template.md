@@ -8,8 +8,8 @@ document-source-title: Open Source Software Country Intelligence
 
 ## Organizations
 
-- [<Shared organization>](<organization-slug>/index.md)
+* [<Shared organization>](<organization-slug>/index.md)
 
 ## Sources
 
-- [OSOR country intelligence collection](<osor-collection-url>)
+* [OSOR country intelligence collection](<osor-collection-url>)

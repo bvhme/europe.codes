@@ -25,4 +25,4 @@ Not known.
 
 ## Sources
 
-- [OSOR country report](../osor-country-report.md)
+* [OSOR country report](../osor-country-report.md)

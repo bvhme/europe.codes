@@ -24,8 +24,8 @@ Not known.
 
 ## Organizations
 
-- [<Organization>](<organization-slug>/index.md)
+* [<Organization>](<organization-slug>/index.md)
 
 ## Sources
 
-- [OSOR country report](osor-country-report.md)
+* [OSOR country report](osor-country-report.md)

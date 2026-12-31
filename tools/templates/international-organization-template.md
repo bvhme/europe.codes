@@ -25,5 +25,5 @@ Not known.
 
 ## Sources
 
-- [Primary OSOR country report](../../<country>/osor-country-report.md)
-- [Additional OSOR country report](../../<country>/osor-country-report.md)
+* [Primary OSOR country report](../../<country>/osor-country-report.md)
+* [Additional OSOR country report](../../<country>/osor-country-report.md)
