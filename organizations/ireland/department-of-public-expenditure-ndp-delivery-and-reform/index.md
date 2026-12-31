@@ -20,8 +20,9 @@ Not known. The report says DPENDR's Government Reform Unit operates Data.gov.ie 
 
 ## Has an OSPO, and what does it do
 
-Not known. OGCIO’s Head of Digital Services discussed a possible government OSPO, but no establishment is reported; this does not establish a DPENDR OSPO.
+The department, home to the Office of the Government Chief Information Officer (OGCIO), oversees public sector spending, procurement and digital policy, including open data and open source, according to the [EU OSPO Network members page](https://interoperable-europe.ec.europa.eu/collection/eu-ospo-network/network-members). It is listed as a member of the [EU OSPO Network](../../international/eu-ospo-network/index.md). The OSOR report noted a possible government OSPO was discussed but not established; the members page does not explicitly confirm a dedicated OSPO within the department.
 
 ## Sources
 
 * [OSOR country report](../osor-country-report.md)
+* [EU OSPO Network members — Interoperable Europe Portal](https://interoperable-europe.ec.europa.eu/collection/eu-ospo-network/network-members)

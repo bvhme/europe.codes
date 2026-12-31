@@ -19,8 +19,9 @@ GitHub repositories include [eID middleware](https://github.com/Fedict/eid-mw), 
 
 ## Has an OSPO, and what does it do
 
-Not known.
+FPS BOSA hosts the Digital Transformation directorate and OSPO work that leads digital strategy and platforms for federal administrations, according to the [EU OSPO Network members page](https://interoperable-europe.ec.europa.eu/collection/eu-ospo-network/network-members). It is a member of the [EU OSPO Network](../../international/eu-ospo-network/index.md).
 
 ## Sources
 
 * [OSOR country report](../osor-country-report.md)
+* [EU OSPO Network members — Interoperable Europe Portal](https://interoperable-europe.ec.europa.eu/collection/eu-ospo-network/network-members)

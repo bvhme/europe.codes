@@ -19,8 +19,9 @@ The report identifies [developer.overheid.nl](https://developer.overheid.nl/) as
 
 ## Has an OSPO, and what does it do
 
-BZK established its Open Source Programme Office in 2023 to implement “Open, Unless” and remove barriers to open-source adoption and development. The index also records that the OSPO developed the Developer Portal in 2025.
+BZK established its Open Source Programme Office in 2023 to implement “Open, Unless” and remove barriers to open-source adoption and development. The index also records that the OSPO developed the Developer Portal in 2025. The [EU OSPO Network members page](https://interoperable-europe.ec.europa.eu/collection/eu-ospo-network/network-members) describes the BZK OSPO (established 2023) as the national public sector OSPO that drives the "open unless" policy and supports code release across the central government. It is a member of the [EU OSPO Network](../../international/eu-ospo-network/index.md).
 
 ## Sources
 
 * [OSOR country report](../osor-country-report.md)
+* [EU OSPO Network members — Interoperable Europe Portal](https://interoperable-europe.ec.europa.eu/collection/eu-ospo-network/network-members)

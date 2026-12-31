@@ -19,8 +19,9 @@ Shares public-administration code through its [source-code repository](https://c
 
 ## Has an OSPO, and what does it do
 
-The state strategy mandates an OSPO, but the collected text does not confirm its establishment or specify its role. Support for Digital Hub Schleswig-Holstein is a separate strategy element and does not prove that the hub is the OSPO.
+The Schleswig-Holstein OSPO (established 2025) is the state government's central hub for planning and coordinating open source adoption to boost digital sovereignty across the administration and steward shared code and collaborations, according to the [EU OSPO Network members page](https://interoperable-europe.ec.europa.eu/collection/eu-ospo-network/network-members). It is a member of the [EU OSPO Network](../../international/eu-ospo-network/index.md).
 
 ## Sources
 
 * [OSOR country report](../osor-country-report.md)
+* [EU OSPO Network members — Interoperable Europe Portal](https://interoperable-europe.ec.europa.eu/collection/eu-ospo-network/network-members)
