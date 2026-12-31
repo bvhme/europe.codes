@@ -23,6 +23,7 @@ Not known.
 ## Organizations
 
 * [Digital Commons EDIC](digital-commons-edic/index.md)
+* [EU OSPO Network](eu-ospo-network/index.md)
 * [LocalGov Drupal council partnership](localgov-drupal/index.md)
 * [Mijn Bureau collaboration](mijn-bureau/index.md)
 * [Nordic Institute for Interoperability Solutions (NIIS)](nordic-institute-for-interoperability-solutions/index.md)
