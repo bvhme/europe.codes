@@ -1,0 +1,26 @@
+title: Europe Codes
+description: >-
+  Public administrations that develop software, their open source
+  policies, OSPOs, and forges.
+theme: jekyll-theme-minimal
+markdown: kramdown
+
+plugins:
+  - jekyll-relative-links
+
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: default
+
+exclude:
+  - AGENTS.md
+  - CONTRIBUTING.md
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - opencode.jsonc
+  - tools
+  - vendor
