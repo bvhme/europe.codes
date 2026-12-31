@@ -19,8 +19,9 @@ Not known.
 
 ## Has an OSPO, and what does it do
 
-Not known.
+OS2 (established 2012) is Denmark's public sector open source association, mostly consisting of municipalities, that collaboratively specify, develop, govern, and share reusable digital solutions with vendors to reduce lock-in and share public code, according to the [EU OSPO Network members page](https://interoperable-europe.ec.europa.eu/collection/eu-ospo-network/network-members). It is a member of the [EU OSPO Network](../../international/eu-ospo-network/index.md).
 
 ## Sources
 
 * [OSOR country report](../osor-country-report.md)
+* [EU OSPO Network members — Interoperable Europe Portal](https://interoperable-europe.ec.europa.eu/collection/eu-ospo-network/network-members)

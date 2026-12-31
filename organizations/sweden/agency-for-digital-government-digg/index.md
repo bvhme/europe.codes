@@ -19,8 +19,9 @@ Digg shares its software through its [GitHub organization](https://github.com/di
 
 ## Has an OSPO, and what does it do
 
-Not known.
+Digg (established 2018) coordinates national digitalisation and common infrastructure, provides guidance and oversight, and adopts and uses open source with public code hosted on GitHub, according to the [EU OSPO Network members page](https://interoperable-europe.ec.europa.eu/collection/eu-ospo-network/network-members). The members page lists an OSPO contact (ospo@digg.se). It is a member of the [EU OSPO Network](../../international/eu-ospo-network/index.md).
 
 ## Sources
 
 * [OSOR country report](../osor-country-report.md)
+* [EU OSPO Network members — Interoperable Europe Portal](https://interoperable-europe.ec.europa.eu/collection/eu-ospo-network/network-members)

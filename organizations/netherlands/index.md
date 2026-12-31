@@ -41,6 +41,7 @@ The report presents BZK’s OSPO as central to national coordination. This role 
 * [Kadaster](kadaster/index.md)
 * [Logius](logius/index.md)
 * [Mijn Bureau collaboration](../international/mijn-bureau/index.md)
+* [Ministry of Health, Welfare and Sport](ministry-of-health-welfare-and-sport/index.md)
 * [Ministry of the Interior and Kingdom Relations](ministry-of-the-interior-and-kingdom-relations/index.md)
 * [Municipality of Amsterdam](municipality-of-amsterdam/index.md)
 * [Municipality of Haarlem](municipality-of-haarlem/index.md)
@@ -48,7 +49,9 @@ The report presents BZK’s OSPO as central to national coordination. This role 
 * [OSPO Knowledge Network](ospo-knowledge-network/index.md)
 * [Pleio Foundation](pleio-foundation/index.md)
 * [Public Spaces](public-spaces/index.md)
+* [SURF](surf/index.md)
 * [TenneT](tennet/index.md)
+* [Zeeland Province](zeeland-province/index.md)
 
 ## Sources
 

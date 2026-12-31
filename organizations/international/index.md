@@ -22,6 +22,7 @@ Not known.
 
 ## Organizations
 
+* [CERN](cern/index.md)
 * [Digital Commons EDIC](digital-commons-edic/index.md)
 * [EU OSPO Network](eu-ospo-network/index.md)
 * [LocalGov Drupal council partnership](localgov-drupal/index.md)

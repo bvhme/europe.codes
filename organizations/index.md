@@ -47,6 +47,10 @@ These European country indexes answer the README fields at country level and lin
 * [Ukraine](ukraine/index.md)
 * [United Kingdom](united-kingdom/index.md)
 
+## EU institutions
+
+* [European Union institutions](eu/index.md)
+
 ## International organizations
 
 * [Shared international organizations](international/index.md)

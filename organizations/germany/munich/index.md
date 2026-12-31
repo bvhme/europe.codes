@@ -19,8 +19,9 @@ Not known.
 
 ## Has an OSPO, and what does it do
 
-Munich’s OSPO coordinates and promotes municipal open-source projects and releases code back to the community. Its catalogue and repository support reuse.
+Munich Open Source (established 2024) is the city's public portal for using, improving, and publishing open source software, anchored by an OSPO within it@M, the City of Munich's in-house IT service provider, that coordinates strategy, community, licensing, and procurement advice across the administration, according to the [EU OSPO Network members page](https://interoperable-europe.ec.europa.eu/collection/eu-ospo-network/network-members). It is a member of the [EU OSPO Network](../../international/eu-ospo-network/index.md).
 
 ## Sources
 
 * [OSOR country report](../osor-country-report.md)
+* [EU OSPO Network members — Interoperable Europe Portal](https://interoperable-europe.ec.europa.eu/collection/eu-ospo-network/network-members)

@@ -19,8 +19,9 @@ Its [Open Source and Digital Commons Unit](https://code.gouv.fr/fr/mission/offre
 
 ## Has an OSPO, and what does it do
 
-Not known.
+DINUM's Pôle Open Source et Communs Numériques (Open Source and Digital Commons Hub, established 2021) is the French state's public sector OSPO. It runs code.gouv.fr, supports administrations in using and publishing open source, animates the BlueHats community and the network of public OSPOs, and steers open commons policy, according to the [EU OSPO Network members page](https://interoperable-europe.ec.europa.eu/collection/eu-ospo-network/network-members). It is a member of the [EU OSPO Network](../../international/eu-ospo-network/index.md).
 
 ## Sources
 
 * [OSOR country report](../osor-country-report.md)
+* [EU OSPO Network members — Interoperable Europe Portal](https://interoperable-europe.ec.europa.eu/collection/eu-ospo-network/network-members)

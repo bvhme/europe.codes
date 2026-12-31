@@ -18,8 +18,9 @@ It maintains a [GitHub organization](https://github.com/belastingdienst).
 
 ## Has an OSPO, and what does it do
 
-The administration has an Open Source Programme Office, but its office-specific role is not stated. ALEF and the GitHub organization are administration-level facts and are not proven OSPO duties.
+The administration's "Bureau Open Source Software" (established 2021) acts as its OSPO to prepare and govern publication and use of its open source code, according to the [EU OSPO Network members page](https://interoperable-europe.ec.europa.eu/collection/eu-ospo-network/network-members). It is a member of the [EU OSPO Network](../../international/eu-ospo-network/index.md).
 
 ## Sources
 
 * [OSOR country report](../osor-country-report.md)
+* [EU OSPO Network members — Interoperable Europe Portal](https://interoperable-europe.ec.europa.eu/collection/eu-ospo-network/network-members)

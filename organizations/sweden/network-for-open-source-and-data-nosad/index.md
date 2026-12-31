@@ -19,8 +19,9 @@ NOSAD's [website source code](https://gitlab.com/open-data-knowledge-sharing/ope
 
 ## Has an OSPO, and what does it do
 
-Not known.
+NOSAD (established 2020) is Sweden's public sector network for open data and open source. It publishes guidance and runs workshops and the Swedish OSPO network (including the offentligkod catalogue), according to the [EU OSPO Network members page](https://interoperable-europe.ec.europa.eu/collection/eu-ospo-network/network-members). It is a member of the [EU OSPO Network](../../international/eu-ospo-network/index.md).
 
 ## Sources
 
 * [OSOR country report](../osor-country-report.md)
+* [EU OSPO Network members — Interoperable Europe Portal](https://interoperable-europe.ec.europa.eu/collection/eu-ospo-network/network-members)
